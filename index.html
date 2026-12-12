@@ -130,6 +130,8 @@ h2{font-size:1.3rem;line-height:1.5;margin:0 0 6px;font-weight:800}
 .cmp-row.me{border-color:var(--brand);background:#f1f6f2;box-shadow:var(--shadow)}
 .cmp-row.me .pr{color:var(--brand-700)}
 .foot{font-size:.76rem;color:#7b8a87;margin:12px 0 0;line-height:1.7}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.url{direction:ltr;unicode-bidi:isolate;display:inline-block;word-break:break-word}
 
 /* ---------- faq ---------- */
 details{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:0;margin:0 0 8px;overflow:hidden}
@@ -162,7 +164,7 @@ footer a{color:var(--brand-700);font-weight:700;text-decoration:none}
   max-width:620px;margin:0 auto;
 }
 .bar .p{font-size:.8rem;color:var(--muted);line-height:1.35}
-.bar .p b{display:block;font-size:1rem;color:var(--brand-700);font-weight:800}
+.bar .p b{display:block;font-size:1rem;color:var(--brand-700);font-weight:800;white-space:nowrap}
 .bar .btn{flex:0 0 auto}
 
 @media (min-width:560px){
@@ -224,7 +226,7 @@ footer a{color:var(--brand-700);font-weight:700;text-decoration:none}
 
       <div class="card">
         <h3><span class="dot"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M8 7h6a3 3 0 0 1 0 6H8m0 0h6.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span> باقات وعمولة على كل كشف</h3>
-        <p>فيزيتا بقت باقات من <b>900 لـ3,400 ج.م</b> في الشهر، وبعد ما الباقة تخلص فيه عمولة <b>162–219 ج.م</b> على الكشف. دكتور كشفه 100 ج.م لقى الباقة الأساسية بتطلب منه 650 ج.م. عيادتي مش بتاخد نسبة من الكشف — لا باقة ولا عمولة.</p>
+        <p>فيزيتا بقت باقات من <b><span class="num">900</span> لحد <span class="num">3,400</span> ج.م</b> في الشهر، وبعد ما الباقة تخلص فيه عمولة <b><span class="num">162–219</span> ج.م</b> على الكشف. دكتور كشفه 100 ج.م لقى الباقة الأساسية بتطلب منه 650 ج.م. عيادتي مش بتاخد نسبة من الكشف — لا باقة ولا عمولة.</p>
       </div>
 
       <div class="card">
@@ -365,15 +367,15 @@ footer a{color:var(--brand-700);font-weight:700;text-decoration:none}
         <div class="nt">مفيش عمولة على الكشف · مفيش رسوم إعداد · بيشتغل أوفلاين</div>
       </div>
       <div class="cmp-row">
-        <div class="top"><span class="nm">فيزيتا</span><span class="pr">باقات 900–3,400 ج.م</span></div>
-        <div class="nt">في الشهر، وبعد الباقة عمولة 162–219 ج.م على الكشف</div>
+        <div class="top"><span class="nm">فيزيتا</span><span class="pr">باقات <span class="num">900–3,400</span> ج.م</span></div>
+        <div class="nt">في الشهر، وبعد الباقة عمولة <span class="num">162–219</span> ج.م على الكشف</div>
       </div>
       <div class="cmp-row">
-        <div class="top"><span class="nm">تابابا</span><span class="pr">799–3,299 ج.م</span></div>
+        <div class="top"><span class="nm">تابابا</span><span class="pr"><span class="num">799–3,299</span> ج.م</span></div>
         <div class="nt">في الشهر + 2,500 ج.م إعداد</div>
       </div>
       <div class="cmp-row">
-        <div class="top"><span class="nm">دوكسترا</span><span class="pr">799–8,999 ج.م</span></div>
+        <div class="top"><span class="nm">دوكسترا</span><span class="pr"><span class="num">799–8,999</span> ج.م</span></div>
         <div class="nt">في الشهر</div>
       </div>
       <div class="cmp-row">
@@ -442,16 +444,16 @@ footer a{color:var(--brand-700);font-weight:700;text-decoration:none}
 
   <footer>
     <p><b>عيادتي</b> — من عمر، صيدلي ومطوّر مصري. بيعمل كمان «أجزخانة» لبرامج الصيدليات.</p>
-    <p>واتساب: <a href="https://wa.me/201025901223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%AA%D9%8A%20%D9%88%D8%A3%D8%AC%D8%B1%D8%A8%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9" rel="noopener">0102 590 1223</a> · البرنامج: <a href="https://omar-honey-eg.github.io/eyada/" target="_blank" rel="noopener">omar-honey-eg.github.io/eyada</a></p>
+    <p>واتساب: <a href="https://wa.me/201025901223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%AA%D9%8A%20%D9%88%D8%A3%D8%AC%D8%B1%D8%A8%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9" rel="noopener"><span class="num">0102 590 1223</span></a> · البرنامج: <a href="https://omar-honey-eg.github.io/eyada/" target="_blank" rel="noopener"><span class="url">omar-honey-eg.github.io/eyada</span></a></p>
     <p>الصفحة دي بتعرّف بالبرنامج. الأسعار والمميزات ممكن تتغير.</p>
   </footer>
 
 </main>
 
 <div class="bar">
-  <div class="p">من غير عمولة على الكشف<b>199 ج.م / شهر</b></div>
+  <div class="p">من غير عمولة على الكشف<b>199 ج.م/شهر</b></div>
   <a class="btn btn-wa btn-sm" href="https://wa.me/201025901223?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%AA%D9%8A%20%D9%88%D8%A3%D8%AC%D8%B1%D8%A8%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9" rel="noopener">واتساب</a>
 </div>
 
 </body>
-</html>
+  </html>
